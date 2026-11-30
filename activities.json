@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-11-29T02:48:25",
-  "total": 188,
+  "scraped_at": "2026-11-30T03:04:17",
+  "total": 191,
   "activities": [
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
@@ -362,22 +362,6 @@
       "source": "niceday"
     },
     {
-      "title": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3730965230594",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "北區",
-      "age_min": 7,
-      "age_max": 12,
-      "price": null,
-      "is_free": null,
-      "summary": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
-      "organizer": "HuHu 瀚宇教育",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
       "title": "【7~12歲｜台中北區】STEAM 科學五日冬令營：勇闖神秘島",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3730954994048",
       "date_start": null,
@@ -406,6 +390,22 @@
       "is_free": null,
       "summary": "【3~12歲｜含餐】早餐約會：近距離認識爬蟲萌寵！",
       "organizer": "胖鬛蜥城市特寵餐廳 Fatty Iguana",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
+      "title": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3730965230594",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "北區",
+      "age_min": 7,
+      "age_max": 12,
+      "price": null,
+      "is_free": null,
+      "summary": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
+      "organizer": "HuHu 瀚宇教育",
       "tags": [],
       "source": "niceday"
     },
@@ -1830,6 +1830,24 @@
       "source": "accupass"
     },
     {
+      "title": "聖誕把好心情掛起來｜扭扭棒聖誕花圈DIY",
+      "url": "https://www.accupass.com/event/2610080543091858644441",
+      "date_start": "2026-12-24",
+      "date_end": "2026-12-24",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "聖誕把好心情掛起來｜扭扭棒聖誕花圈DIY",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
       "title": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
       "url": "https://www.accupass.com/event/2611191108091328695827",
       "date_start": "2026-12-04",
@@ -1940,25 +1958,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【興安分館】11/24-11/29 多元閱讀 ~ 遇見未來 公共藝術-徵選作品公開展覽",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-11-24",
-      "date_end": "2026-11-29",
-      "location_city": "台中市",
-      "location_address": "興安分館北屯區  1F親子共讀區",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【興安分館】11/24-11/29 多元閱讀 ~ 遇見未來 公共藝術-徵選作品公開展覽｜2026-11-24 ~ 2026-11-29 08:30-21:00｜興安分館北屯區  1F親子共讀區",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "藝術課",
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
       "title": "【台中幼兒園 ",
       "url": "https://www.accupass.com/event/2611100533071329588336",
       "date_start": "2026-11-21",
@@ -2054,6 +2053,24 @@
       "price": 0,
       "is_free": true,
       "summary": "【西區分館】01/06 小天使書車-惠華幼兒園班訪｜2027-01-06 ~ 2027-01-06 14:30-16:00｜西區  惠華幼兒園",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
+      "title": "【精武圖書館】12/26 小太陽故事屋《100個耶誕老公公》",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "location_city": "台中市",
+      "location_address": "精武圖書館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【精武圖書館】12/26 小太陽故事屋《100個耶誕老公公》｜2026-12-26 ~ 2026-12-26 10:00-11:00｜精武圖書館",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -2169,6 +2186,42 @@
       "source": "taichung_culture"
     },
     {
+      "title": "【精武圖書館】12/19 小太陽故事屋《聖誕老公公的魔法失靈了》",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "location_city": "台中市",
+      "location_address": "精武圖書館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【精武圖書館】12/19 小太陽故事屋《聖誕老公公的魔法失靈了》｜2026-12-19 ~ 2026-12-19 10:00-11:30｜精武圖書館",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
+      "title": "【北區分館】12/故事百寶箱~豆豆水果派對之聖誕節快樂",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "location_city": "台中市",
+      "location_address": "北區分館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【北區分館】12/故事百寶箱~豆豆水果派對之聖誕節快樂｜2026-12-19 ~ 2026-12-19 10:30-11:10｜北區分館",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
       "title": "【中區分館】12/19  新住民(粵語)母語繪本說故事《小豬不會飛》",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-12-19",
@@ -2234,6 +2287,42 @@
       "price": 0,
       "is_free": true,
       "summary": "(延期辦理)(已額滿)【總館】內在風景製圖法：手工書創作工作坊｜2026-12-12 ~ 2026-12-12 14:00-15:30｜總館",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
+      "title": "【精武圖書館】12/12 小太陽故事屋《獅子補習班》",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "location_city": "台中市",
+      "location_address": "精武圖書館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【精武圖書館】12/12 小太陽故事屋《獅子補習班》｜2026-12-12 ~ 2026-12-12 10:00-11:00｜精武圖書館",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
+      "title": "【北區分館】12/12故事百寶箱~黑鮪魚的旅行",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "location_city": "台中市",
+      "location_address": "北區分館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【北區分館】12/12故事百寶箱~黑鮪魚的旅行｜2026-12-12 ~ 2026-12-12 10:30-11:10｜北區分館",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -2439,6 +2528,24 @@
       "source": "taichung_culture"
     },
     {
+      "title": "【北區分館】12/05故事百寶箱~小羊睡不著",
+      "url": "https://activity.culture.taichung.gov.tw/",
+      "date_start": "2026-12-05",
+      "date_end": "2026-12-05",
+      "location_city": "台中市",
+      "location_address": "北區分館",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【北區分館】12/05故事百寶箱~小羊睡不著｜2026-12-05 ~ 2026-12-05 10:30-11:10｜北區分館",
+      "organizer": "台中市政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "taichung_culture"
+    },
+    {
       "title": "【東區分館】12/5 & 12/19  山海屯故事協會-故事萬花筒",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-12-05",
@@ -2475,9 +2582,9 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【總館】11月份雲朵下的故事圈圈說故事活動",
+      "title": "【總館】12月份雲朵下的故事圈圈說故事活動",
       "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-11-01",
+      "date_start": "2026-12-02",
       "date_end": "2026-12-30",
       "location_city": "台中市",
       "location_address": "總館西屯區  中科路2201號",
@@ -2485,7 +2592,7 @@
       "age_max": null,
       "price": 0,
       "is_free": true,
-      "summary": "【總館】11月份雲朵下的故事圈圈說故事活動｜2026-11-01 ~ 2026-11-29 10:30-15:10｜總館西屯區  中科路2201號",
+      "summary": "【總館】12月份雲朵下的故事圈圈說故事活動｜2026-12-02 ~ 2026-12-30 10:30-15:10｜總館西屯區  中科路2201號",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -2504,42 +2611,6 @@
       "price": 0,
       "is_free": true,
       "summary": "【西區分館】12/02 小天使書車-惠華幼兒園班訪(閱讀起步走活動)｜2026-12-02 ~ 2026-12-02 14:30-16:00｜西區  惠華幼兒園",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【西屯分館】11/29任意門故事屋：精彩繪本大集合",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-11-29",
-      "date_end": "2026-11-29",
-      "location_city": "台中市",
-      "location_address": "西屯分館西屯區  一樓兒童閱覽區",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【西屯分館】11/29任意門故事屋：精彩繪本大集合｜2026-11-29 ~ 2026-11-29 14:00-15:00｜西屯分館西屯區  一樓兒童閱覽區",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【西屯分館】11/29西屯假日放電影：動物園驚魂夜",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-11-29",
-      "date_end": "2026-11-29",
-      "location_city": "台中市",
-      "location_address": "西屯分館西屯區  一樓兒童閱覽區",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【西屯分館】11/29西屯假日放電影：動物園驚魂夜｜2026-11-29 ~ 2026-11-29 10:00-11:30｜西屯分館西屯區  一樓兒童閱覽區",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -2601,24 +2672,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【南屯分館】11/01-11/29【走進繪本讀黎明】特展",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-11-01",
-      "date_end": "2026-11-29",
-      "location_city": "台中市",
-      "location_address": "南屯分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【南屯分館】11/01-11/29【走進繪本讀黎明】特展｜2026-11-01 ~ 2026-11-29 08:30-21:00｜南屯分館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
       "title": "【南區分館】11/1-11/30 秋日故事大冒險主題書展",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-11-01",
@@ -2657,7 +2710,7 @@
     {
       "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
       "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=5b3dd544aaa378d7ca9a2e9a",
-      "date_start": "2026-11-29",
+      "date_start": "2026-12-01",
       "date_end": "2028-12-31",
       "location_city": "台中市",
       "location_address": "臺中市40453 臺中市北區館前路一號",
@@ -2900,19 +2953,21 @@
       "source": "culture_cloud"
     },
     {
-      "title": "我繪這樣畫！iPad電繪共創繪本工作坊｜零基礎新手-11/29",
-      "url": "https://www.accupass.com/event/2611130617354333174100",
-      "date_start": "2026-11-29",
-      "date_end": "2026-11-29",
-      "location_city": "彰化縣",
+      "title": "元首館~紅茶漫時光",
+      "url": "https://www.accupass.com/event/2611220853411153282308",
+      "date_start": "2027-01-16",
+      "date_end": "2027-01-16",
+      "location_city": "南投縣",
       "location_address": null,
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "我繪這樣畫！iPad電繪共創繪本工作坊｜零基礎新手-11/29",
+      "summary": "元首館~紅茶漫時光",
       "organizer": null,
-      "tags": [],
+      "tags": [
+        "室內"
+      ],
       "source": "accupass"
     },
     {
@@ -3348,9 +3403,9 @@
       "source": "culture_cloud"
     },
     {
-      "title": "2026年11月【員林市立圖書館-說故事活動】共3場",
+      "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
       "url": "https://www.facebook.com/yuanlinlibrary",
-      "date_start": "2026-11-01",
+      "date_start": "2026-12-06",
       "date_end": "2026-12-20",
       "location_city": "彰化縣",
       "location_address": "彰化縣員林市三民街2之1號",
@@ -3358,7 +3413,7 @@
       "age_max": null,
       "price": 0,
       "is_free": true,
-      "summary": "2026年11月【員林市立圖書館-說故事活動】共3場｜彰化縣員林市立圖書館",
+      "summary": "2026年12月【員林市立圖書館-說故事活動】共2場｜彰化縣員林市立圖書館",
       "organizer": "(中華民國)員林市立圖書館志工、彰化縣故事閱讀協會",
       "tags": [
         "室內"
