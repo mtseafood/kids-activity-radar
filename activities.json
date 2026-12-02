@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-01T10:19:38",
-  "total": 225,
+  "scraped_at": "2026-12-02T17:15:22",
+  "total": 220,
   "activities": [
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
@@ -268,6 +268,24 @@
       "source": "niceday"
     },
     {
+      "title": "【小一以上】孩子的第一堂 3D 列印入門！輕鬆體驗 3D 列印筆",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3252990560786",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "西屯區",
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【小一以上】孩子的第一堂 3D 列印入門！輕鬆體驗 3D 列印筆",
+      "organizer": "彩家 3D 列印",
+      "tags": [
+        "體驗課"
+      ],
+      "source": "niceday"
+    },
+    {
       "title": "【6~10歲｜台中】賦格音樂探險家三日冬令營",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3731980706652",
       "date_start": null,
@@ -280,22 +298,6 @@
       "is_free": null,
       "summary": "【6~10歲｜台中】賦格音樂探險家三日冬令營",
       "organizer": "賦格兒童音樂",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
-      "title": "【7~10歲｜五日｜台中西區】CSI 科學小偵探打包勝利 2027 冬令營",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3732795907620",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "西區",
-      "age_min": 7,
-      "age_max": 10,
-      "price": null,
-      "is_free": null,
-      "summary": "【7~10歲｜五日｜台中西區】CSI 科學小偵探打包勝利 2027 冬令營",
-      "organizer": "WINWIN 打包勝利",
       "tags": [],
       "source": "niceday"
     },
@@ -359,6 +361,22 @@
       "price": null,
       "is_free": null,
       "summary": "【9~12歲｜二日｜台中西屯區】AI＋3D 列印小職人打包勝利 2027 冬令營",
+      "organizer": "WINWIN 打包勝利",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
+      "title": "【7~10歲｜五日｜台中西區】CSI 科學小偵探打包勝利 2027 冬令營",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3732795907620",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "西區",
+      "age_min": 7,
+      "age_max": 10,
+      "price": null,
+      "is_free": null,
+      "summary": "【7~10歲｜五日｜台中西區】CSI 科學小偵探打包勝利 2027 冬令營",
       "organizer": "WINWIN 打包勝利",
       "tags": [],
       "source": "niceday"
@@ -476,22 +494,6 @@
       "source": "niceday"
     },
     {
-      "title": "【8~12歲】昆蟲生態，蟲窩的考克羅區實驗室三日冬令營：邏輯思考 X 動手操作",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3659915013870",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "南屯區",
-      "age_min": 8,
-      "age_max": 12,
-      "price": null,
-      "is_free": null,
-      "summary": "【8~12歲】昆蟲生態，蟲窩的考克羅區實驗室三日冬令營：邏輯思考 X 動手操作",
-      "organizer": "蟲窩自然生態工作室-大台中",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
       "title": "【2~2.5歲】Level 1 親子互動班：有趣環式體能 X 感覺統合 X 肢體協調發展",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3651726286100",
       "date_start": null,
@@ -564,7 +566,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 25,
+      "price": 26,
       "is_free": false,
       "summary": "【全台團體邀課】花藝芳療體驗・企業包班・親子活動",
       "organizer": "貝拉公主花藝",
@@ -613,44 +615,6 @@
       "source": "pinkoi"
     },
     {
-      "title": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
-      "url": "https://www.pinkoi.com/product/yh2AgFhT",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 38,
-      "is_free": false,
-      "summary": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
-      "organizer": "MISTER 手作皮件專門店",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
-      "title": "台中 繪畫/手作/自由創作 (一人成團)",
-      "url": "https://www.pinkoi.com/product/St5UKAA6",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 14,
-      "is_free": false,
-      "summary": "台中 繪畫/手作/自由創作 (一人成團)",
-      "organizer": "歐勳洋行",
-      "tags": [
-        "DIY手作",
-        "藝術課"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "孵畫室 l 流體時鐘 l 流動畫 l 體驗課程",
       "url": "https://www.pinkoi.com/product/CxkcC9c4",
       "date_start": null,
@@ -663,6 +627,25 @@
       "is_free": false,
       "summary": "孵畫室 l 流體時鐘 l 流動畫 l 體驗課程",
       "organizer": "孵畫室",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
+      "url": "https://www.pinkoi.com/product/yh2AgFhT",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 39,
+      "is_free": false,
+      "summary": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
+      "organizer": "MISTER 手作皮件專門店",
       "tags": [
         "DIY手作",
         "體驗課"
@@ -716,29 +699,10 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 25,
+      "price": 26,
       "is_free": false,
       "summary": "【體驗季優惠】台中手作/一人成團/搖搖馬皮革體驗",
       "organizer": "沐籟Moonlight 工藝設計/選品/體驗店",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
-      "title": "皮革體驗課程-星空皮革明信片【1人成行】",
-      "url": "https://www.pinkoi.com/product/vwzx7ULk",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 32,
-      "is_free": false,
-      "summary": "皮革體驗課程-星空皮革明信片【1人成行】",
-      "organizer": "歌珊地 創藝家",
       "tags": [
         "DIY手作",
         "體驗課"
@@ -765,21 +729,59 @@
       "source": "pinkoi"
     },
     {
-      "title": "聖誕節造型馬林糖體驗 小班制教學",
-      "url": "https://www.pinkoi.com/product/zsRzSZxd",
+      "title": "皮革體驗課程-星空皮革明信片【1人成行】",
+      "url": "https://www.pinkoi.com/product/vwzx7ULk",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 113,
+      "price": 32,
       "is_free": false,
-      "summary": "聖誕節造型馬林糖體驗 小班制教學",
-      "organizer": "Yutian御甜手作",
+      "summary": "皮革體驗課程-星空皮革明信片【1人成行】",
+      "organizer": "歌珊地 創藝家",
       "tags": [
         "DIY手作",
         "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "【聖誕製香體驗】手工線香 香錐 製香課程",
+      "url": "https://www.pinkoi.com/product/FmpCpMy8",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 39,
+      "is_free": false,
+      "summary": "【聖誕製香體驗】手工線香 香錐 製香課程",
+      "organizer": "禾青香堂 Hochin",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "台中 繪畫/手作/自由創作 (一人成團)",
+      "url": "https://www.pinkoi.com/product/St5UKAA6",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 14,
+      "is_free": false,
+      "summary": "台中 繪畫/手作/自由創作 (一人成團)",
+      "organizer": "歐勳洋行",
+      "tags": [
+        "DIY手作",
+        "藝術課"
       ],
       "source": "pinkoi"
     },
@@ -792,7 +794,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 38,
+      "price": 39,
       "is_free": false,
       "summary": "孵畫室 l 台中流體畫體驗 l 流動畫 l 體驗課程",
       "organizer": "孵畫室",
@@ -830,7 +832,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 25,
+      "price": 26,
       "is_free": false,
       "summary": "【體驗季優惠】黃銅皮革鑰匙圈/一人成班/金工皮革體驗",
       "organizer": "沐籟Moonlight 工藝設計/選品/體驗店",
@@ -860,25 +862,6 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/8XQCTTQP",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 43,
-      "is_free": false,
-      "summary": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
-      "organizer": "孵畫室",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "流體托盤  含流動畫布體驗 流體招財貓 流體熊 (可使用文化幣)",
       "url": "https://www.pinkoi.com/product/2qk3b59a",
       "date_start": null,
@@ -891,6 +874,25 @@
       "is_free": false,
       "summary": "流體托盤  含流動畫布體驗 流體招財貓 流體熊 (可使用文化幣)",
       "organizer": "覓謐me.169",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/8XQCTTQP",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 44,
+      "is_free": false,
+      "summary": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
+      "organizer": "孵畫室",
       "tags": [
         "DIY手作",
         "體驗課"
@@ -955,6 +957,25 @@
       "source": "pinkoi"
     },
     {
+      "title": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/NA4amANT",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 44,
+      "is_free": false,
+      "summary": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
+      "organizer": "孵畫室",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
       "title": "太陽眼鏡盒/眼鏡盒/袋/包 【燙金體驗/一人成團】台中東海課程",
       "url": "https://www.pinkoi.com/product/gmhsnejW",
       "date_start": null,
@@ -963,7 +984,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 38,
+      "price": 39,
       "is_free": false,
       "summary": "太陽眼鏡盒/眼鏡盒/袋/包 【燙金體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -974,18 +995,18 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/NA4amANT",
+      "title": "台中 花瓶釘線畫體驗 (一人成團)",
+      "url": "https://www.pinkoi.com/product/4MVqq7Qu",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 43,
+      "price": 21,
       "is_free": false,
-      "summary": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
-      "organizer": "孵畫室",
+      "summary": "台中 花瓶釘線畫體驗 (一人成團)",
+      "organizer": "歐勳洋行",
       "tags": [
         "DIY手作",
         "體驗課"
@@ -1050,17 +1071,17 @@
       "source": "pinkoi"
     },
     {
-      "title": "台中 花瓶釘線畫體驗 (一人成團)",
-      "url": "https://www.pinkoi.com/product/4MVqq7Qu",
+      "title": "【台中】卡片/信紙 燙印體驗 (一人成團)",
+      "url": "https://www.pinkoi.com/product/FW33w8Qt",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 21,
+      "price": 16,
       "is_free": false,
-      "summary": "台中 花瓶釘線畫體驗 (一人成團)",
+      "summary": "【台中】卡片/信紙 燙印體驗 (一人成團)",
       "organizer": "歐勳洋行",
       "tags": [
         "DIY手作",
@@ -1088,44 +1109,6 @@
       "source": "pinkoi"
     },
     {
-      "title": "台中 再生手工紙體驗 (一人成團)",
-      "url": "https://www.pinkoi.com/product/iYxNVbAU",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 17,
-      "is_free": false,
-      "summary": "台中 再生手工紙體驗 (一人成團)",
-      "organizer": "歐勳洋行",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
-      "title": "【台中】卡片/信紙 燙印體驗 (一人成團)",
-      "url": "https://www.pinkoi.com/product/FW33w8Qt",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 16,
-      "is_free": false,
-      "summary": "【台中】卡片/信紙 燙印體驗 (一人成團)",
-      "organizer": "歐勳洋行",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "台中 手繪首飾/磁鐵 DIY體驗 (一人成團)",
       "url": "https://www.pinkoi.com/product/AB4MpQBy",
       "date_start": null,
@@ -1137,6 +1120,25 @@
       "price": 17,
       "is_free": false,
       "summary": "台中 手繪首飾/磁鐵 DIY體驗 (一人成團)",
+      "organizer": "歐勳洋行",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "台中 再生手工紙體驗 (一人成團)",
+      "url": "https://www.pinkoi.com/product/iYxNVbAU",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 17,
+      "is_free": false,
+      "summary": "台中 再生手工紙體驗 (一人成團)",
       "organizer": "歐勳洋行",
       "tags": [
         "DIY手作",
@@ -1163,6 +1165,24 @@
       "source": "pinkoi"
     },
     {
+      "title": "台中 鯨躍羊毛氈杯蓋 (一人成團)",
+      "url": "https://www.pinkoi.com/product/DSJUfjdu",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 34,
+      "is_free": false,
+      "summary": "台中 鯨躍羊毛氈杯蓋 (一人成團)",
+      "organizer": "歐勳洋行",
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "pinkoi"
+    },
+    {
       "title": "寵物窩編織  貓窩編織  狗窩編織  倉鼠窩編織  寵物床",
       "url": "https://www.pinkoi.com/product/4bMgQjHv",
       "date_start": null,
@@ -1171,7 +1191,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 90,
+      "price": 91,
       "is_free": false,
       "summary": "寵物窩編織  貓窩編織  狗窩編織  倉鼠窩編織  寵物床",
       "organizer": "覓謐me.169",
@@ -1207,7 +1227,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 113,
+      "price": 114,
       "is_free": false,
       "summary": "浪漫菠蘿麵包屋壁掛飾",
       "organizer": "妮娜愛手作藝術工作室（實體課程請先聊聊設計師後再再下單)",
@@ -1229,24 +1249,6 @@
       "is_free": false,
       "summary": "聖誕節限定 瓶中聖誕玻璃罩(含燈串)",
       "organizer": "Meet Forist",
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "pinkoi"
-    },
-    {
-      "title": "台中 鯨躍羊毛氈杯蓋 (一人成團)",
-      "url": "https://www.pinkoi.com/product/DSJUfjdu",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 33,
-      "is_free": false,
-      "summary": "台中 鯨躍羊毛氈杯蓋 (一人成團)",
-      "organizer": "歐勳洋行",
       "tags": [
         "DIY手作"
       ],
@@ -1279,7 +1281,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 98,
+      "price": 99,
       "is_free": false,
       "summary": "【二叁室】醜萌泡泡浴芭 3060是兩人費用",
       "organizer": "二叁室手作教室",
@@ -1297,7 +1299,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 345,
+      "price": 348,
       "is_free": false,
       "summary": "台灣麵包花與紙黏土推廣協會仿真設計證書課程",
       "organizer": "妮娜愛手作藝術工作室（實體課程請先聊聊設計師後再再下單)",
@@ -1351,7 +1353,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 98,
+      "price": 99,
       "is_free": false,
       "summary": "【二叁室】花瓣氣泡泡澡球 3060是兩人費用",
       "organizer": "二叁室手作教室",
@@ -1361,17 +1363,17 @@
       "source": "pinkoi"
     },
     {
-      "title": "台中 海廢浮球花器 (一人成團)",
-      "url": "https://www.pinkoi.com/product/dAz3Y6WV",
+      "title": "台中 浮球空鳳─海洋生物植栽 (一人成團)",
+      "url": "https://www.pinkoi.com/product/6tnBFEdE",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 24,
+      "price": 21,
       "is_free": false,
-      "summary": "台中 海廢浮球花器 (一人成團)",
+      "summary": "台中 浮球空鳳─海洋生物植栽 (一人成團)",
       "organizer": "歐勳洋行",
       "tags": [
         "DIY手作"
@@ -1387,7 +1389,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 33,
+      "price": 34,
       "is_free": false,
       "summary": "【一人成團】可愛動物小桌花 台中手作課程",
       "organizer": "Meet Forist",
@@ -1487,24 +1489,6 @@
       "source": "pinkoi"
     },
     {
-      "title": "台中 浮球頭足類 空氣鳳梨植栽 (一人成團)",
-      "url": "https://www.pinkoi.com/product/iH3A3RAb",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 21,
-      "is_free": false,
-      "summary": "台中 浮球頭足類 空氣鳳梨植栽 (一人成團)",
-      "organizer": "歐勳洋行",
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "【二叁室】醜萌泡泡浴芭 1800是一人費用",
       "url": "https://www.pinkoi.com/product/K4teYRNe",
       "date_start": null,
@@ -1523,8 +1507,8 @@
       "source": "pinkoi"
     },
     {
-      "title": "台中 浮球空鳳─海洋生物植栽 (一人成團)",
-      "url": "https://www.pinkoi.com/product/6tnBFEdE",
+      "title": "台中 浮球頭足類 空氣鳳梨植栽 (一人成團)",
+      "url": "https://www.pinkoi.com/product/iH3A3RAb",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
@@ -1533,7 +1517,25 @@
       "age_max": null,
       "price": 21,
       "is_free": false,
-      "summary": "台中 浮球空鳳─海洋生物植栽 (一人成團)",
+      "summary": "台中 浮球頭足類 空氣鳳梨植栽 (一人成團)",
+      "organizer": "歐勳洋行",
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "台中 海廢浮球花器 (一人成團)",
+      "url": "https://www.pinkoi.com/product/dAz3Y6WV",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 24,
+      "is_free": false,
+      "summary": "台中 海廢浮球花器 (一人成團)",
       "organizer": "歐勳洋行",
       "tags": [
         "DIY手作"
@@ -1621,7 +1623,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 316,
+      "price": 319,
       "is_free": false,
       "summary": "台灣麵包花與紙黏土推廣協會小禮設計證書課程",
       "organizer": "妮娜愛手作藝術工作室（實體課程請先聊聊設計師後再再下單)",
@@ -1639,7 +1641,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 336,
+      "price": 338,
       "is_free": false,
       "summary": "台灣麵包花與紙黏土推廣協會童趣甜點黏土證書課",
       "organizer": "妮娜愛手作藝術工作室（實體課程請先聊聊設計師後再再下單)",
@@ -1647,44 +1649,6 @@
         "DIY手作"
       ],
       "source": "pinkoi"
-    },
-    {
-      "title": "STEAM科技手作體驗課-聖誕樹",
-      "url": "https://www.accupass.com/event/2611100252201589964342",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "STEAM科技手作體驗課-聖誕樹",
-      "organizer": null,
-      "tags": [
-        "體驗課",
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
-      "title": "[台中] 和菓子手作體驗 - 栗栗楓情",
-      "url": "https://www.accupass.com/event/2611031443231860176027",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "[台中] 和菓子手作體驗 - 栗栗楓情",
-      "organizer": null,
-      "tags": [
-        "體驗課",
-        "DIY手作"
-      ],
-      "source": "accupass"
     },
     {
       "title": "《台中大里手作體驗》遇見我的聖誕小怪獸｜自由創作 × DIY手作 × 創意提袋",
@@ -1706,17 +1670,36 @@
       "source": "accupass"
     },
     {
-      "title": "【小小音樂大師課】長笛＋大提琴 × 胡桃鉗｜ 台中",
-      "url": "https://www.accupass.com/event/2601171502451411111740",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
+      "title": "STEAM科技手作體驗課-聖誕樹",
+      "url": "https://www.accupass.com/event/2611100252201589964342",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "【小小音樂大師課】長笛＋大提琴 × 胡桃鉗｜ 台中",
+      "summary": "STEAM科技手作體驗課-聖誕樹",
+      "organizer": null,
+      "tags": [
+        "體驗課",
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
+      "url": "https://www.accupass.com/event/2610230809531178741646",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
       "organizer": null,
       "tags": [
         "職業體驗"
@@ -1742,17 +1725,107 @@
       "source": "accupass"
     },
     {
-      "title": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
-      "url": "https://www.accupass.com/event/2610230809531178741646",
-      "date_start": "2027-01-23",
-      "date_end": "2027-01-23",
+      "title": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
+      "url": "https://www.accupass.com/event/2611190951144742441650",
+      "date_start": "2026-12-11",
+      "date_end": "2026-12-11",
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
+      "summary": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【聖誕樹DIY】冬日調色盤 Led燈大聖誕樹 ",
+      "url": "https://www.accupass.com/event/2611191035391352882360",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-18",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【聖誕樹DIY】冬日調色盤 Led燈大聖誕樹 ",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "風箏調色盤！彩繪風箏DIY",
+      "url": "https://www.accupass.com/event/2611130649201034804490",
+      "date_start": "2026-12-06",
+      "date_end": "2026-12-06",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "風箏調色盤！彩繪風箏DIY",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【台中手作】Maji戀愛解命所 ‧ 自我探索三部曲【星盤 × 生命靈數 × 香氛療癒DIY｜打造專屬香氛 × 遇見命中相合的異性】",
+      "url": "https://www.accupass.com/event/2611120746505380537110",
+      "date_start": "2026-12-05",
+      "date_end": "2026-12-05",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "【台中手作】Maji戀愛解命所 ‧ 自我探索三部曲【星盤 × 生命靈數 × 香氛療癒DIY｜打造專屬香氛 × 遇見命中相合的異性】",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
+      "url": "https://www.accupass.com/event/2611191108091328695827",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-04",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【小小音樂大師課】長笛＋大提琴 × 胡桃鉗｜ 台中",
+      "url": "https://www.accupass.com/event/2601171502451411111740",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【小小音樂大師課】長笛＋大提琴 × 胡桃鉗｜ 台中",
       "organizer": null,
       "tags": [
         "職業體驗"
@@ -1796,17 +1869,17 @@
       "source": "accupass"
     },
     {
-      "title": "風箏調色盤！彩繪風箏DIY",
-      "url": "https://www.accupass.com/event/2611130649201034804490",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
+      "title": "一簪一花，戴進日常｜螺鈿花髮簪DIY手作課",
+      "url": "https://www.accupass.com/event/2610050912468966295280",
+      "date_start": "2026-12-03",
+      "date_end": "2026-12-03",
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "風箏調色盤！彩繪風箏DIY",
+      "summary": "一簪一花，戴進日常｜螺鈿花髮簪DIY手作課",
       "organizer": null,
       "tags": [
         "DIY手作"
@@ -1833,24 +1906,6 @@
       "source": "accupass"
     },
     {
-      "title": "一簪一花，戴進日常｜螺鈿花髮簪DIY手作課",
-      "url": "https://www.accupass.com/event/2610050912468966295280",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-03",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "一簪一花，戴進日常｜螺鈿花髮簪DIY手作課",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
       "title": "聖誕把好心情掛起來｜扭扭棒聖誕花圈DIY",
       "url": "https://www.accupass.com/event/2610080543091858644441",
       "date_start": "2026-12-24",
@@ -1862,78 +1917,6 @@
       "price": null,
       "is_free": null,
       "summary": "聖誕把好心情掛起來｜扭扭棒聖誕花圈DIY",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
-      "title": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
-      "url": "https://www.accupass.com/event/2611191108091328695827",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
-      "title": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
-      "url": "https://www.accupass.com/event/2611190951144742441650",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
-      "title": "【聖誕樹DIY】冬日調色盤 Led燈大聖誕樹 ",
-      "url": "https://www.accupass.com/event/2611191035391352882360",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【聖誕樹DIY】冬日調色盤 Led燈大聖誕樹 ",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
-      "title": "【台中手作】Maji戀愛解命所 ‧ 自我探索三部曲【星盤 × 生命靈數 × 香氛療癒DIY｜打造專屬香氛 × 遇見命中相合的異性】",
-      "url": "https://www.accupass.com/event/2611120746505380537110",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【台中手作】Maji戀愛解命所 ‧ 自我探索三部曲【星盤 × 生命靈數 × 香氛療癒DIY｜打造專屬香氛 × 遇見命中相合的異性】",
       "organizer": null,
       "tags": [
         "DIY手作"
@@ -2017,24 +2000,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "《小小音樂大師課》孩子們的冬季交響樂・臺中",
-      "url": "https://www.opentix.life/program/2115710740029333504",
-      "date_start": "2026-12-19",
-      "date_end": "2027-02-21",
-      "location_city": "台中市",
-      "location_address": "臺中市西屯區惠來路二段101號",
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": false,
-      "summary": "《小小音樂大師課》孩子們的冬季交響樂・臺中｜臺中國家歌劇院排練室3",
-      "organizer": null,
-      "tags": [
-        "職業體驗"
-      ],
-      "source": "culture_cloud"
-    },
-    {
       "title": "【台中幼兒園 ",
       "url": "https://www.accupass.com/event/2611100533071329588336",
       "date_start": "2026-11-21",
@@ -2080,24 +2045,6 @@
       "summary": "聖誕英文繪本 × 對話卡牌遊戲：親子一起開口說英文",
       "organizer": null,
       "tags": [],
-      "source": "accupass"
-    },
-    {
-      "title": "舞笛室內樂團聖誕親子音樂劇 《聖誕快樂！快來打開胡桃鉗音樂故事書》",
-      "url": "https://www.accupass.com/event/2609171548301323848746",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "舞笛室內樂團聖誕親子音樂劇 《聖誕快樂！快來打開胡桃鉗音樂故事書》",
-      "organizer": null,
-      "tags": [
-        "室內"
-      ],
       "source": "accupass"
     },
     {
@@ -3163,17 +3110,17 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【西區分館】12/02 小天使書車-惠華幼兒園班訪(閱讀起步走活動)",
+      "title": "【西屯分館】12/01-12/31主題書展-「跟著西方文學繪本～漫遊趣」",
       "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-02",
+      "date_start": "2026-12-01",
+      "date_end": "2026-12-31",
       "location_city": "台中市",
-      "location_address": "西區  惠華幼兒園",
+      "location_address": "西屯分館西屯區  一樓主題書展區",
       "age_min": null,
       "age_max": null,
       "price": 0,
       "is_free": true,
-      "summary": "【西區分館】12/02 小天使書車-惠華幼兒園班訪(閱讀起步走活動)｜2026-12-02 ~ 2026-12-02 14:30-16:00｜西區  惠華幼兒園",
+      "summary": "【西屯分館】12/01-12/31主題書展-「跟著西方文學繪本～漫遊趣」｜2026-12-01 ~ 2026-12-31 08:30-21:00｜西屯分館西屯區  一樓主題書展區",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -3289,41 +3236,9 @@
       "source": "taichung_culture"
     },
     {
-      "title": "《這一頁，寫下我們》2026 台中少年兒童合唱團音樂會",
-      "url": "https://www.opentix.life/program/2114958761601798144",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "location_city": "台中市",
-      "location_address": "臺中市西屯區惠來路二段101號",
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": false,
-      "summary": "《這一頁，寫下我們》2026 台中少年兒童合唱團音樂會｜臺中國家歌劇院小劇場",
-      "organizer": null,
-      "tags": [],
-      "source": "culture_cloud"
-    },
-    {
-      "title": "親子公益音樂劇《部落英雄 大冒險2.0》",
-      "url": "https://www.opentix.life/program/2099712528911405057",
-      "date_start": "2027-01-02",
-      "date_end": "2027-01-03",
-      "location_city": "台中市",
-      "location_address": "臺中市西屯區惠來路二段101號",
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": false,
-      "summary": "親子公益音樂劇《部落英雄 大冒險2.0》｜臺中國家歌劇院中劇院",
-      "organizer": null,
-      "tags": [],
-      "source": "culture_cloud"
-    },
-    {
       "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
       "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=5b3dd544aaa378d7ca9a2e9a",
-      "date_start": "2026-12-02",
+      "date_start": "2026-12-03",
       "date_end": "2028-12-31",
       "location_city": "台中市",
       "location_address": "臺中市40453 臺中市北區館前路一號",
