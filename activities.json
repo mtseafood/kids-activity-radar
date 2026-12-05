@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T10:55:28",
-  "total": 248,
+  "scraped_at": "2026-12-05T03:16:23",
+  "total": 245,
   "activities": [
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
@@ -396,22 +396,6 @@
       "source": "niceday"
     },
     {
-      "title": "【3~12歲｜含餐】早餐約會：近距離認識爬蟲萌寵！",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3671046140436",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "西區",
-      "age_min": 3,
-      "age_max": 12,
-      "price": null,
-      "is_free": null,
-      "summary": "【3~12歲｜含餐】早餐約會：近距離認識爬蟲萌寵！",
-      "organizer": "胖鬛蜥城市特寵餐廳 Fatty Iguana",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
       "title": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3730965230594",
       "date_start": null,
@@ -424,6 +408,22 @@
       "is_free": null,
       "summary": "【7~12歲｜台中北區】不可思議！怪奇實驗室三日冬令營",
       "organizer": "HuHu 瀚宇教育",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
+      "title": "【3~12歲｜含餐】早餐約會：近距離認識爬蟲萌寵！",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3671046140436",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "西區",
+      "age_min": 3,
+      "age_max": 12,
+      "price": null,
+      "is_free": null,
+      "summary": "【3~12歲｜含餐】早餐約會：近距離認識爬蟲萌寵！",
+      "organizer": "胖鬛蜥城市特寵餐廳 Fatty Iguana",
       "tags": [],
       "source": "niceday"
     },
@@ -689,8 +689,8 @@
       "source": "pinkoi"
     },
     {
-      "title": "【體驗季優惠】台中手作/一人成團/搖搖馬皮革體驗",
-      "url": "https://www.pinkoi.com/product/JmuAd6Ep",
+      "title": "【體驗季優惠】黃銅皮革鑰匙圈/一人成班/金工皮革體驗",
+      "url": "https://www.pinkoi.com/product/gYKLSpNG",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
@@ -699,7 +699,7 @@
       "age_max": null,
       "price": 26,
       "is_free": false,
-      "summary": "【體驗季優惠】台中手作/一人成團/搖搖馬皮革體驗",
+      "summary": "【體驗季優惠】黃銅皮革鑰匙圈/一人成班/金工皮革體驗",
       "organizer": "沐籟Moonlight 工藝設計/選品/體驗店",
       "tags": [
         "DIY手作",
@@ -822,8 +822,8 @@
       "source": "pinkoi"
     },
     {
-      "title": "【體驗季優惠】黃銅皮革鑰匙圈/一人成班/金工皮革體驗",
-      "url": "https://www.pinkoi.com/product/gYKLSpNG",
+      "title": "【體驗季優惠】台中手作/一人成團/搖搖馬皮革體驗",
+      "url": "https://www.pinkoi.com/product/JmuAd6Ep",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
@@ -832,7 +832,7 @@
       "age_max": null,
       "price": 26,
       "is_free": false,
-      "summary": "【體驗季優惠】黃銅皮革鑰匙圈/一人成班/金工皮革體驗",
+      "summary": "【體驗季優惠】台中手作/一人成團/搖搖馬皮革體驗",
       "organizer": "沐籟Moonlight 工藝設計/選品/體驗店",
       "tags": [
         "DIY手作",
@@ -1271,17 +1271,17 @@
       "source": "pinkoi"
     },
     {
-      "title": "【二叁室】醜萌泡泡浴芭 3060是兩人費用",
-      "url": "https://www.pinkoi.com/product/eQTardQy",
+      "title": "【二叁室】水晶泡澡球泡澡球 1800是一人費用",
+      "url": "https://www.pinkoi.com/product/ii8cFMmp",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 99,
+      "price": 58,
       "is_free": false,
-      "summary": "【二叁室】醜萌泡泡浴芭 3060是兩人費用",
+      "summary": "【二叁室】水晶泡澡球泡澡球 1800是一人費用",
       "organizer": "二叁室手作教室",
       "tags": [
         "DIY手作"
@@ -1343,24 +1343,6 @@
       "source": "pinkoi"
     },
     {
-      "title": "【二叁室】花瓣氣泡泡澡球 3060是兩人費用",
-      "url": "https://www.pinkoi.com/product/t3MZdtqY",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 99,
-      "is_free": false,
-      "summary": "【二叁室】花瓣氣泡泡澡球 3060是兩人費用",
-      "organizer": "二叁室手作教室",
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "【手鐲/手環】含燙金 一人成團【台中東海課程】",
       "url": "https://www.pinkoi.com/product/Dds38Bdn",
       "date_start": null,
@@ -1373,6 +1355,24 @@
       "is_free": false,
       "summary": "【手鐲/手環】含燙金 一人成團【台中東海課程】",
       "organizer": "MISTER 手作皮件專門店",
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "【二叁室】花瓣氣泡泡澡球 3060是兩人費用",
+      "url": "https://www.pinkoi.com/product/t3MZdtqY",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 99,
+      "is_free": false,
+      "summary": "【二叁室】花瓣氣泡泡澡球 3060是兩人費用",
+      "organizer": "二叁室手作教室",
       "tags": [
         "DIY手作"
       ],
@@ -1433,6 +1433,24 @@
       "source": "pinkoi"
     },
     {
+      "title": "【二叁室】醜萌泡泡浴芭 3060是兩人費用",
+      "url": "https://www.pinkoi.com/product/eQTardQy",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 99,
+      "is_free": false,
+      "summary": "【二叁室】醜萌泡泡浴芭 3060是兩人費用",
+      "organizer": "二叁室手作教室",
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "pinkoi"
+    },
+    {
       "title": "【二叁室】花瓣氣泡泡澡球 1800是一人費用",
       "url": "https://www.pinkoi.com/product/h6YW6PHP",
       "date_start": null,
@@ -1444,24 +1462,6 @@
       "price": 58,
       "is_free": false,
       "summary": "【二叁室】花瓣氣泡泡澡球 1800是一人費用",
-      "organizer": "二叁室手作教室",
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "pinkoi"
-    },
-    {
-      "title": "【二叁室】水晶泡澡球泡澡球 1800是一人費用",
-      "url": "https://www.pinkoi.com/product/ii8cFMmp",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 58,
-      "is_free": false,
-      "summary": "【二叁室】水晶泡澡球泡澡球 1800是一人費用",
       "organizer": "二叁室手作教室",
       "tags": [
         "DIY手作"
@@ -1778,24 +1778,6 @@
       "source": "accupass"
     },
     {
-      "title": "辦公療癒擺件｜財富水晶樹DIY",
-      "url": "https://www.accupass.com/event/2610080507372260473750",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "辦公療癒擺件｜財富水晶樹DIY",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
       "title": "風箏調色盤！彩繪風箏DIY",
       "url": "https://www.accupass.com/event/2611130649201034804490",
       "date_start": "2026-12-06",
@@ -1833,17 +1815,17 @@
       "source": "accupass"
     },
     {
-      "title": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
-      "url": "https://www.accupass.com/event/2611191108091328695827",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
+      "title": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
+      "url": "https://www.accupass.com/event/2611190951144742441650",
+      "date_start": "2026-12-11",
+      "date_end": "2026-12-11",
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "【聖誕樹DIY】冬日調色盤 畫框聖誕樹 ",
+      "summary": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
       "organizer": null,
       "tags": [
         "DIY手作"
@@ -1869,28 +1851,10 @@
       "source": "accupass"
     },
     {
-      "title": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
-      "url": "https://www.accupass.com/event/2611190951144742441650",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【聖誕花圈DIY】冬日調色盤(大)聖誕花圈 ",
-      "organizer": null,
-      "tags": [
-        "DIY手作"
-      ],
-      "source": "accupass"
-    },
-    {
       "title": "【台中手作】Maji戀愛解命所 ‧ 自我探索三部曲【星盤 × 生命靈數 × 香氛療癒DIY｜打造專屬香氛 × 遇見命中相合的異性】",
       "url": "https://www.accupass.com/event/2611120746505380537110",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
@@ -1943,9 +1907,9 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【溪東分館】12/04小小說書人-繪本說故事",
+      "title": "【溪東分館】12/11小小說書人-繪本說故事",
       "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-04",
+      "date_start": "2026-12-11",
       "date_end": "2026-12-11",
       "location_city": "台中市",
       "location_address": "溪東分館 1F親子共讀區",
@@ -1953,7 +1917,7 @@
       "age_max": null,
       "price": 0,
       "is_free": true,
-      "summary": "【溪東分館】12/04小小說書人-繪本說故事｜2026-12-04 ~ 2026-12-04 10:00-11:00｜溪東分館 1F親子共讀區",
+      "summary": "【溪東分館】12/11小小說書人-繪本說故事｜2026-12-11 ~ 2026-12-11 10:00-00:00｜溪東分館 1F親子共讀區",
       "organizer": "台中市政府文化局",
       "tags": [
         "職業體驗",
@@ -3409,24 +3373,6 @@
       "price": 0,
       "is_free": true,
       "summary": "【四張犁分館】12/5-寶貝故事屋~誰是最漂亮的孩子｜2026-12-05 ~ 2026-12-05 10:30-11:10｜四張犁分館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【大墩分館】12/04 小腳丫親子讀書會",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "location_city": "台中市",
-      "location_address": "大墩分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【大墩分館】12/04 小腳丫親子讀書會｜2026-12-04 ~ 2026-12-04 19:20-20:30｜大墩分館",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
