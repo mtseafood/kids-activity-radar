@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-17T02:01:54",
-  "total": 208,
+  "scraped_at": "2026-12-18T01:06:54",
+  "total": 205,
   "activities": [
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
@@ -136,6 +136,25 @@
       "tags": [
         "體驗課",
         "DIY手作"
+      ],
+      "source": "niceday"
+    },
+    {
+      "title": "【7歲以上｜雙語】樹脂流動藝術 DIY｜海洋風擺件：多功能手作小木架",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3275381100997",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "西區",
+      "age_min": 7,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【7歲以上｜雙語】樹脂流動藝術 DIY｜海洋風擺件：多功能手作小木架",
+      "organizer": "心流藝概念社",
+      "tags": [
+        "DIY手作",
+        "藝術課"
       ],
       "source": "niceday"
     },
@@ -425,6 +444,22 @@
       "source": "niceday"
     },
     {
+      "title": "【6~12歲】Level 4 進階體操班：培養核心肌群 X 學習空翻動作 X 訓練爆發力",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3656848157503",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "北區",
+      "age_min": 6,
+      "age_max": 12,
+      "price": null,
+      "is_free": null,
+      "summary": "【6~12歲】Level 4 進階體操班：培養核心肌群 X 學習空翻動作 X 訓練爆發力",
+      "organizer": "樂童體操聯盟 台中五權聯盟",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
       "title": "【2~4歲】幼兒游泳：心肺訓練 X 小班精緻教學 X 學習自救游泳技巧",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3655668676523",
       "date_start": null,
@@ -453,38 +488,6 @@
       "is_free": null,
       "summary": "【8~12歲】昆蟲生態，蟲窩的考克羅區實驗室三日冬令營：邏輯思考 X 動手操作",
       "organizer": "蟲窩自然生態工作室-大台中",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
-      "title": "【6~12歲】Level 4 進階體操班：培養核心肌群 X 學習空翻動作 X 訓練爆發力",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3656848157503",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "北區",
-      "age_min": 6,
-      "age_max": 12,
-      "price": null,
-      "is_free": null,
-      "summary": "【6~12歲】Level 4 進階體操班：培養核心肌群 X 學習空翻動作 X 訓練爆發力",
-      "organizer": "樂童體操聯盟 台中五權聯盟",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
-      "title": "【4.5~6歲】Level 3 基礎體操班：體適能 X 單槓翻滾 X 控制平衡",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3653182926002",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "北區",
-      "age_min": 5,
-      "age_max": 6,
-      "price": null,
-      "is_free": null,
-      "summary": "【4.5~6歲】Level 3 基礎體操班：體適能 X 單槓翻滾 X 控制平衡",
-      "organizer": "樂童體操聯盟 台中五權聯盟",
       "tags": [],
       "source": "niceday"
     },
@@ -553,25 +556,6 @@
       "source": "niceday"
     },
     {
-      "title": "台中陶藝體驗活動—手拉坯 下單前請先詢問時段喔",
-      "url": "https://www.pinkoi.com/product/LZUQWVqq",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": 16,
-      "is_free": false,
-      "summary": "台中陶藝體驗活動—手拉坯 下單前請先詢問時段喔",
-      "organizer": "華山窯huashan.kiln",
-      "tags": [
-        "DIY手作",
-        "體驗課"
-      ],
-      "source": "pinkoi"
-    },
-    {
       "title": "小方包/零錢卡包【燙金體驗/自主體驗/一人成團】台中東海課程",
       "url": "https://www.pinkoi.com/product/AJyhC9i7",
       "date_start": null,
@@ -584,6 +568,25 @@
       "is_free": false,
       "summary": "小方包/零錢卡包【燙金體驗/自主體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
+      "tags": [
+        "DIY手作",
+        "體驗課"
+      ],
+      "source": "pinkoi"
+    },
+    {
+      "title": "台中陶藝體驗活動—手拉坯 下單前請先詢問時段喔",
+      "url": "https://www.pinkoi.com/product/LZUQWVqq",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": 16,
+      "is_free": false,
+      "summary": "台中陶藝體驗活動—手拉坯 下單前請先詢問時段喔",
+      "organizer": "華山窯huashan.kiln",
       "tags": [
         "DIY手作",
         "體驗課"
@@ -648,17 +651,17 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 台中流體畫體驗 l 流動畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/8ktQzSEp",
+      "title": "孵畫室 l 台中流體熊體驗 l 流動畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/hVt6EdVS",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 39,
+      "price": 40,
       "is_free": false,
-      "summary": "孵畫室 l 台中流體畫體驗 l 流動畫 l 體驗課程",
+      "summary": "孵畫室 l 台中流體熊體驗 l 流動畫 l 體驗課程",
       "organizer": "孵畫室",
       "tags": [
         "DIY手作",
@@ -762,17 +765,17 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 台中流體熊體驗 l 流動畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/hVt6EdVS",
+      "title": "孵畫室 l 台中流體畫體驗 l 流動畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/8ktQzSEp",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 40,
+      "price": 39,
       "is_free": false,
-      "summary": "孵畫室 l 台中流體熊體驗 l 流動畫 l 體驗課程",
+      "summary": "孵畫室 l 台中流體畫體驗 l 流動畫 l 體驗課程",
       "organizer": "孵畫室",
       "tags": [
         "DIY手作",
@@ -1645,24 +1648,6 @@
       "source": "accupass"
     },
     {
-      "title": "【小小音樂大師課】低音提琴 × 傑克與豌豆｜台中",
-      "url": "https://www.accupass.com/event/2610230743062960525460",
-      "date_start": "2026-12-26",
-      "date_end": "2026-12-26",
-      "location_city": "台中市",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【小小音樂大師課】低音提琴 × 傑克與豌豆｜台中",
-      "organizer": null,
-      "tags": [
-        "職業體驗"
-      ],
-      "source": "accupass"
-    },
-    {
       "title": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
       "url": "https://www.accupass.com/event/2610230809531178741646",
       "date_start": "2027-01-23",
@@ -1674,6 +1659,24 @@
       "price": null,
       "is_free": null,
       "summary": "【小小音樂大師課】雙簧管 × 乞丐王子｜台中",
+      "organizer": null,
+      "tags": [
+        "職業體驗"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "【小小音樂大師課】低音提琴 × 傑克與豌豆｜台中",
+      "url": "https://www.accupass.com/event/2610230743062960525460",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【小小音樂大師課】低音提琴 × 傑克與豌豆｜台中",
       "organizer": null,
       "tags": [
         "職業體驗"
@@ -2399,24 +2402,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【四張犁分館】12/19寶貝故事屋~There's Nothing to Do!",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "location_city": "台中市",
-      "location_address": "四張犁分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【四張犁分館】12/19寶貝故事屋~There's Nothing to Do!｜2026-12-19 ~ 2026-12-19 10:30-11:10｜四張犁分館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
       "title": "【西區分館】12/19 故事萬花筒：月亮晚安",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-12-19",
@@ -2687,24 +2672,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【東區分館】12/17  開心果姐姐說故事",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-17",
-      "date_end": "2026-12-17",
-      "location_city": "台中市",
-      "location_address": "東區分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【東區分館】12/17  開心果姐姐說故事｜2026-12-17 ~ 2026-12-17 10:00-10:40｜東區分館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
       "title": "【北區分館】12/10-12/20社區書展-幼兒環保教育繪本書展",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-12-10",
@@ -2806,24 +2773,6 @@
       "price": 0,
       "is_free": true,
       "summary": "【大安分館】12/4-12/18 閱讀創藝親子共讀｜2026-12-04 ~ 2026-12-18 19:00-20:00｜大安分館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【四張犁分館】2026年12月 英語故事時間",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-03",
-      "date_end": "2026-12-17",
-      "location_city": "台中市",
-      "location_address": "四張犁分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【四張犁分館】2026年12月 英語故事時間｜2026-12-03 ~ 2026-12-17 10:00-10:30｜四張犁分館",
       "organizer": "台中市政府文化局",
       "tags": [
         "室內"
@@ -3067,7 +3016,7 @@
     {
       "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
       "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=5b3dd544aaa378d7ca9a2e9a",
-      "date_start": "2026-12-17",
+      "date_start": "2026-12-18",
       "date_end": "2028-12-31",
       "location_city": "台中市",
       "location_address": "臺中市40453 臺中市北區館前路一號",
