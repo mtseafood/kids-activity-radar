@@ -1,19 +1,19 @@
 {
-  "scraped_at": "2026-12-20T00:17:41",
-  "total": 179,
+  "scraped_at": "2026-12-21T00:51:34",
+  "total": 173,
   "activities": [
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
       "url": "https://www.misterdonut.com.tw/ContentDetail/%E3%80%90DIY%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E5%B0%8F%E7%83%98%E7%84%99%E5%B8%AB%E9%96%8B%E8%AA%B2%E4%B8%AD%EF%BC%81-2010200001-221",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
+      "date_start": null,
+      "date_end": null,
       "location_city": "台中市",
       "location_address": "台中市西屯區台灣大道三段251號12樓 (台中遠東百貨)",
       "age_min": 3,
       "age_max": null,
       "price": 700,
       "is_free": false,
-      "summary": "穿小小烘焙師制服裝飾甜甜圈，台中遠百門市。場次：12/6、12/12、12/13、12/19、12/20，電話/粉專報名",
+      "summary": "穿小小烘焙師制服裝飾甜甜圈，台中遠百門市。場次：請致電門市詢問，電話/粉專報名",
       "organizer": "Mister Donut 統一多拿滋",
       "tags": [
         "DIY手作",
@@ -508,6 +508,22 @@
       "source": "niceday"
     },
     {
+      "title": "【全年齡｜含餐】與最萌「爬寵」近距離互動的午後時光！",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3671039600278",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "西區",
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "【全年齡｜含餐】與最萌「爬寵」近距離互動的午後時光！",
+      "organizer": "胖鬛蜥城市特寵餐廳 Fatty Iguana",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
       "title": "【4個月~2歲】寶寶游泳 X 親子共游",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3649659416736",
       "date_start": null,
@@ -536,22 +552,6 @@
       "is_free": null,
       "summary": "【4個月~2歲｜台中】寶寶游泳 X 親子共游",
       "organizer": "水天使游泳學校 永春校",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
-      "title": "【全年齡｜含餐】與最萌「爬寵」近距離互動的午後時光！",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3671039600278",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "西區",
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "【全年齡｜含餐】與最萌「爬寵」近距離互動的午後時光！",
-      "organizer": "胖鬛蜥城市特寵餐廳 Fatty Iguana",
       "tags": [],
       "source": "niceday"
     },
@@ -621,7 +621,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 39,
+      "price": 34,
       "is_free": false,
       "summary": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -716,7 +716,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 48,
+      "price": 42,
       "is_free": false,
       "summary": "小方包/零錢卡包【燙金體驗/自主體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -792,7 +792,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 35,
+      "price": 31,
       "is_free": false,
       "summary": "真皮筆袋【燙金體驗/自主體驗/一人成團】【台中東海課程】",
       "organizer": "MISTER 手作皮件專門店",
@@ -906,7 +906,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 39,
+      "price": 34,
       "is_free": false,
       "summary": "太陽眼鏡盒/眼鏡盒/袋/包 【燙金體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -1293,7 +1293,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 32,
+      "price": 28,
       "is_free": false,
       "summary": "【手鐲/手環】含燙金 一人成團【台中東海課程】",
       "organizer": "MISTER 手作皮件專門店",
@@ -1611,6 +1611,25 @@
       "source": "accupass"
     },
     {
+      "title": "植物療癒體驗：花草占卜 × 草本足浴包DIY",
+      "url": "https://www.accupass.com/event/2612090714069054964380",
+      "date_start": "2027-02-02",
+      "date_end": "2027-02-02",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "植物療癒體驗：花草占卜 × 草本足浴包DIY",
+      "organizer": null,
+      "tags": [
+        "體驗課",
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
       "title": "【小小音樂大師課】低音提琴 × 傑克與豌豆｜台中",
       "url": "https://www.accupass.com/event/2610230743062960525460",
       "date_start": "2026-12-26",
@@ -1701,6 +1720,42 @@
       "source": "accupass"
     },
     {
+      "title": "青草按摩槌DIY：香氣與草本的療癒手作日",
+      "url": "https://www.accupass.com/event/2612090741541936661684",
+      "date_start": "2027-02-12",
+      "date_end": "2027-02-12",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "青草按摩槌DIY：香氣與草本的療癒手作日",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
+      "title": "乾燥植物風鈴DIY：把自然的香氣與聲音帶回家",
+      "url": "https://www.accupass.com/event/2612090751251486182214",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-13",
+      "location_city": "台中市",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "乾燥植物風鈴DIY：把自然的香氣與聲音帶回家",
+      "organizer": null,
+      "tags": [
+        "DIY手作"
+      ],
+      "source": "accupass"
+    },
+    {
       "title": "永信醫藥文物館｜聖誕限定活動【我們的聖誕小願望 星星的彩衣DIY 】",
       "url": "https://www.accupass.com/event/2611100825571637608742",
       "date_start": "2026-12-25",
@@ -1749,25 +1804,6 @@
       "price": 0,
       "is_free": true,
       "summary": "【總館】12/26聖誕節【聖誕劇場開演】繪本閱讀活動x魔幻劇場箱DIY｜2026-12-26 ~ 2026-12-26 10:00-12:00｜總館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "DIY手作",
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【西區分館】12/20 聖誕香氛石手作活動",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "location_city": "台中市",
-      "location_address": "西區分館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【西區分館】12/20 聖誕香氛石手作活動｜2026-12-20 ~ 2026-12-20 09:30-11:30｜西區分館",
       "organizer": "台中市政府文化局",
       "tags": [
         "DIY手作",
@@ -2290,78 +2326,6 @@
       "source": "taichung_culture"
     },
     {
-      "title": "【西屯分館】12/20西屯假日放電影：馴鹿大冒險：超越北極光",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "location_city": "台中市",
-      "location_address": "西屯分館西屯區  一樓兒童閱覽區",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【西屯分館】12/20西屯假日放電影：馴鹿大冒險：超越北極光｜2026-12-20 ~ 2026-12-20 10:00-11:30｜西屯分館西屯區  一樓兒童閱覽區",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【總館】穿山甲勇士-2026臺中市立圖書館故事志工劇團全新製作演出",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-20",
-      "location_city": "台中市",
-      "location_address": "總館西屯區  中科路2201號",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【總館】穿山甲勇士-2026臺中市立圖書館故事志工劇團全新製作演出｜2026-12-19 ~ 2026-12-20 11:00-15:40｜總館西屯區  中科路2201號",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【北區分館】12/10-12/20社區書展-幼兒環保教育繪本書展",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-20",
-      "location_city": "台中市",
-      "location_address": "北區  北區親子館",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【北區分館】12/10-12/20社區書展-幼兒環保教育繪本書展｜2026-12-10 ~ 2026-12-20 09:30-16:30｜北區  北區親子館",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
-      "title": "【中區分館】12/6、12/20【電影饗宴】12/6《屁屁偵探：再見親愛的夥伴》； 12/20《忍者亂太郎毒竹忍者隊最強之軍師》",
-      "url": "https://activity.culture.taichung.gov.tw/",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-20",
-      "location_city": "台中市",
-      "location_address": "中區分館中區  兒童室",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "【中區分館】12/6、12/20【電影饗宴】12/6《屁屁偵探：再見親愛的夥伴》； 12/20《忍者亂太郎毒竹忍者隊最強之軍師》｜2026-12-06 ~ 2026-12-20 10:00-12:00",
-      "organizer": "台中市政府文化局",
-      "tags": [
-        "室內"
-      ],
-      "source": "taichung_culture"
-    },
-    {
       "title": "【四張犁分館】2026年12月 寶貝故事屋",
       "url": "https://activity.culture.taichung.gov.tw/",
       "date_start": "2026-12-05",
@@ -2616,7 +2580,7 @@
     {
       "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
       "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=5b3dd544aaa378d7ca9a2e9a",
-      "date_start": "2026-12-20",
+      "date_start": "2026-12-22",
       "date_end": "2028-12-31",
       "location_city": "台中市",
       "location_address": "臺中市40453 臺中市北區館前路一號",
@@ -2684,25 +2648,6 @@
         "室內"
       ],
       "source": "culture_cloud"
-    },
-    {
-      "title": "青木瓜田園採果 × 紅棗巧克力DIY ㇐日體驗",
-      "url": "https://www.accupass.com/event/2611150702092122963494",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "location_city": "苗栗縣",
-      "location_address": null,
-      "age_min": null,
-      "age_max": null,
-      "price": null,
-      "is_free": null,
-      "summary": "青木瓜田園採果 × 紅棗巧克力DIY ㇐日體驗",
-      "organizer": null,
-      "tags": [
-        "體驗課",
-        "DIY手作"
-      ],
-      "source": "accupass"
     },
     {
       "title": "生活工藝館-陶藝DIY手作體驗",
@@ -3152,22 +3097,6 @@
       "source": "culture_cloud"
     },
     {
-      "title": "漫工活藝Craft Flow－顏水龍典藏工藝展",
-      "url": "https://www.ntcri.gov.tw/home/zh-tw",
-      "date_start": "2026-05-29",
-      "date_end": "2026-12-20",
-      "location_city": "南投縣",
-      "location_address": "南投縣草屯鎮中正路573號",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "漫工活藝Craft Flow－顏水龍典藏工藝展｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
-      "organizer": "(中華民國)國立臺灣工藝研究發展中心",
-      "tags": [],
-      "source": "culture_cloud"
-    },
-    {
       "title": "2026年12月【大城鄉立圖書館-主題書展】",
       "url": "https://www.facebook.com/profile.php?id=100067193526955",
       "date_start": "2026-12-01",
@@ -3180,42 +3109,6 @@
       "is_free": true,
       "summary": "2026年12月【大城鄉立圖書館-主題書展】｜彰化縣大城鄉立圖書館",
       "organizer": "(中華民國)彰化縣大城鄉立圖書館",
-      "tags": [
-        "室內"
-      ],
-      "source": "culture_cloud"
-    },
-    {
-      "title": "英文小學堂",
-      "url": "http://www.hsinrong.org",
-      "date_start": "2026-03-01",
-      "date_end": "2026-12-20",
-      "location_city": "南投縣",
-      "location_address": "南投縣竹山鎮大勇路 26 號",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "英文小學堂｜欣榮紀念圖書館暨玉蘭文化會館",
-      "organizer": "(中華民國)汪宥穎",
-      "tags": [
-        "室內"
-      ],
-      "source": "culture_cloud"
-    },
-    {
-      "title": "2026年12月【員林市立圖書館-說故事活動】共2場",
-      "url": "https://www.facebook.com/yuanlinlibrary",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-20",
-      "location_city": "彰化縣",
-      "location_address": "彰化縣員林市三民街2之1號",
-      "age_min": null,
-      "age_max": null,
-      "price": 0,
-      "is_free": true,
-      "summary": "2026年12月【員林市立圖書館-說故事活動】共2場｜彰化縣員林市立圖書館",
-      "organizer": "(中華民國)員林市立圖書館志工、彰化縣故事閱讀協會",
       "tags": [
         "室內"
       ],
