@@ -1,7 +1,27 @@
 {
-  "scraped_at": "2026-12-22T03:02:49",
-  "total": 146,
+  "scraped_at": "2026-12-23T01:55:40",
+  "total": 175,
   "activities": [
+    {
+      "title": "Mister Donut 小小烘焙師 甜甜圈DIY（西屯萬家福門市）",
+      "url": "https://www.misterdonut.com.tw/ContentDetail/%E3%80%90DIY%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E5%B0%8F%E7%83%98%E7%84%99%E5%B8%AB%E9%96%8B%E8%AA%B2%E4%B8%AD%EF%BC%81-2010200001-221",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "location_city": "台中市",
+      "location_address": "台中市西屯區台灣大道四段1086號1樓",
+      "age_min": 3,
+      "age_max": null,
+      "price": 700,
+      "is_free": false,
+      "summary": "穿小小烘焙師制服裝飾甜甜圈，西屯萬家福門市。場次：1/2，電話/粉專報名",
+      "organizer": "Mister Donut 統一多拿滋",
+      "tags": [
+        "DIY手作",
+        "職業體驗",
+        "體驗課"
+      ],
+      "source": "brands"
+    },
     {
       "title": "Mister Donut 小小烘焙師 甜甜圈DIY（台中遠百門市）",
       "url": "https://www.misterdonut.com.tw/ContentDetail/%E3%80%90DIY%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E5%B0%8F%E7%83%98%E7%84%99%E5%B8%AB%E9%96%8B%E8%AA%B2%E4%B8%AD%EF%BC%81-2010200001-221",
@@ -14,26 +34,6 @@
       "price": 700,
       "is_free": false,
       "summary": "穿小小烘焙師制服裝飾甜甜圈，台中遠百門市。場次：請致電門市詢問，電話/粉專報名",
-      "organizer": "Mister Donut 統一多拿滋",
-      "tags": [
-        "DIY手作",
-        "職業體驗",
-        "體驗課"
-      ],
-      "source": "brands"
-    },
-    {
-      "title": "Mister Donut 小小烘焙師 甜甜圈DIY（西屯萬家福門市）",
-      "url": "https://www.misterdonut.com.tw/ContentDetail/%E3%80%90DIY%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E5%B0%8F%E7%83%98%E7%84%99%E5%B8%AB%E9%96%8B%E8%AA%B2%E4%B8%AD%EF%BC%81-2010200001-221",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "台中市西屯區台灣大道四段1086號1樓",
-      "age_min": 3,
-      "age_max": null,
-      "price": 700,
-      "is_free": false,
-      "summary": "穿小小烘焙師制服裝飾甜甜圈，西屯萬家福門市。場次：請致電門市詢問，電話/粉專報名",
       "organizer": "Mister Donut 統一多拿滋",
       "tags": [
         "DIY手作",
@@ -119,25 +119,6 @@
         "體驗課"
       ],
       "source": "brands"
-    },
-    {
-      "title": "【4~10歲】壽司大富翁：DIY 手作壽司體驗",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3724723049652",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "南屯區",
-      "age_min": 4,
-      "age_max": 10,
-      "price": null,
-      "is_free": null,
-      "summary": "【4~10歲】壽司大富翁：DIY 手作壽司體驗",
-      "organizer": "一条通｜台中公益門市",
-      "tags": [
-        "體驗課",
-        "DIY手作"
-      ],
-      "source": "niceday"
     },
     {
       "title": "【7歲以上｜雙語】樹脂流動藝術 DIY｜海洋風擺件：多功能手作小木架",
@@ -348,22 +329,6 @@
       "source": "niceday"
     },
     {
-      "title": "【9~12歲｜二日｜台中西屯區】AI＋3D 列印小職人打包勝利 2027 冬令營",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3733197273711",
-      "date_start": null,
-      "date_end": null,
-      "location_city": "台中市",
-      "location_address": "西屯區",
-      "age_min": 9,
-      "age_max": 12,
-      "price": null,
-      "is_free": null,
-      "summary": "【9~12歲｜二日｜台中西屯區】AI＋3D 列印小職人打包勝利 2027 冬令營",
-      "organizer": "WINWIN 打包勝利",
-      "tags": [],
-      "source": "niceday"
-    },
-    {
       "title": "【7~12歲｜台中北區】STEAM 科學五日冬令營：勇闖神秘島",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3730954994048",
       "date_start": null,
@@ -476,6 +441,22 @@
       "source": "niceday"
     },
     {
+      "title": "【4.5~6歲】Level 3 基礎體操班：體適能 X 單槓翻滾 X 控制平衡",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3653182926002",
+      "date_start": null,
+      "date_end": null,
+      "location_city": "台中市",
+      "location_address": "北區",
+      "age_min": 5,
+      "age_max": 6,
+      "price": null,
+      "is_free": null,
+      "summary": "【4.5~6歲】Level 3 基礎體操班：體適能 X 單槓翻滾 X 控制平衡",
+      "organizer": "樂童體操聯盟 台中五權聯盟",
+      "tags": [],
+      "source": "niceday"
+    },
+    {
       "title": "【8~12歲】昆蟲生態，蟲窩的考克羅區實驗室三日冬令營：邏輯思考 X 動手操作",
       "url": "https://play.niceday.tw/zh-tw/regions/21/products/3659915013870",
       "date_start": null,
@@ -540,18 +521,18 @@
       "source": "niceday"
     },
     {
-      "title": "【4個月~2歲｜台中】寶寶游泳 X 親子共游",
-      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3654468598563",
+      "title": "【3~4.5歲】Level 2 兒童體操班：提升肌耐力 X 訓練平衡感 X 加強肢體協調",
+      "url": "https://play.niceday.tw/zh-tw/regions/21/products/3656713713292",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
-      "location_address": "南屯區",
+      "location_address": "北區",
       "age_min": null,
       "age_max": null,
       "price": null,
       "is_free": null,
-      "summary": "【4個月~2歲｜台中】寶寶游泳 X 親子共游",
-      "organizer": "水天使游泳學校 永春校",
+      "summary": "【3~4.5歲】Level 2 兒童體操班：提升肌耐力 X 訓練平衡感 X 加強肢體協調",
+      "organizer": "樂童體操聯盟 台中五權聯盟",
       "tags": [],
       "source": "niceday"
     },
@@ -640,7 +621,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 34,
+      "price": 39,
       "is_free": false,
       "summary": "【零錢卡包/名片夾】 燙金體驗/一人成團/皮件體驗/台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -754,7 +735,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 42,
+      "price": 48,
       "is_free": false,
       "summary": "小方包/零錢卡包【燙金體驗/自主體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -830,7 +811,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 31,
+      "price": 35,
       "is_free": false,
       "summary": "真皮筆袋【燙金體驗/自主體驗/一人成團】【台中東海課程】",
       "organizer": "MISTER 手作皮件專門店",
@@ -841,8 +822,8 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/8XQCTTQP",
+      "title": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/NA4amANT",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
@@ -851,7 +832,7 @@
       "age_max": null,
       "price": 44,
       "is_free": false,
-      "summary": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
+      "summary": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
       "organizer": "孵畫室",
       "tags": [
         "DIY手作",
@@ -879,8 +860,8 @@
       "source": "pinkoi"
     },
     {
-      "title": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
-      "url": "https://www.pinkoi.com/product/NA4amANT",
+      "title": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
+      "url": "https://www.pinkoi.com/product/8XQCTTQP",
       "date_start": null,
       "date_end": null,
       "location_city": "台中市",
@@ -889,7 +870,7 @@
       "age_max": null,
       "price": 44,
       "is_free": false,
-      "summary": "孵畫室 l 台中流體法鬥存錢筒 l 流體畫 l 體驗課程",
+      "summary": "孵畫室 l 流體月球兔小夜燈存錢筒 l 流體畫 l 體驗課程",
       "organizer": "孵畫室",
       "tags": [
         "DIY手作",
@@ -906,7 +887,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 34,
+      "price": 39,
       "is_free": false,
       "summary": "太陽眼鏡盒/眼鏡盒/袋/包 【燙金體驗/一人成團】台中東海課程",
       "organizer": "MISTER 手作皮件專門店",
@@ -1329,7 +1310,7 @@
       "location_address": null,
       "age_min": null,
       "age_max": null,
-      "price": 28,
+      "price": 32,
       "is_free": false,
       "summary": "【手鐲/手環】含燙金 一人成團【台中東海課程】",
       "organizer": "MISTER 手作皮件專門店",
@@ -2614,6 +2595,213 @@
       "source": "taichung_culture"
     },
     {
+      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
+      "url": "https://cloud.culture.tw/frontsite/inquiry/eventInquiryAction.do?method=showEventDetail&uid=5b3dd544aaa378d7ca9a2e9a",
+      "date_start": "2026-12-23",
+      "date_end": "2028-12-31",
+      "location_city": "台中市",
+      "location_address": "臺中市40453 臺中市北區館前路一號",
+      "age_min": null,
+      "age_max": null,
+      "price": 100,
+      "is_free": false,
+      "summary": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!｜人類文化廳二樓",
+      "organizer": "國立自然科學博物館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "科博館《奇幻自然》常設展",
+      "url": "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/fantastic/",
+      "date_start": "2024-01-19",
+      "date_end": "2034-12-31",
+      "location_city": "台中市",
+      "location_address": "臺中市北區館前路1號",
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": false,
+      "summary": "科博館《奇幻自然》常設展｜國立自然科學博物館",
+      "organizer": "國立自然科學博物館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "科博館《大地瑰寶》礦物常設展",
+      "url": "https://web3.nmns.edu.tw/Exhibits/114/2025earths-treasures/",
+      "date_start": "2025-09-17",
+      "date_end": "2035-12-31",
+      "location_city": "台中市",
+      "location_address": "臺中市北區館前路1號",
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": false,
+      "summary": "科博館《大地瑰寶》礦物常設展｜國立自然科學博物館",
+      "organizer": "國立自然科學博物館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "「陳千武文學客廳」特色展覽",
+      "url": "https://www.facebook.com/share/p/1CAKRmn7MY/",
+      "date_start": "2026-01-02",
+      "date_end": "2026-12-31",
+      "location_city": "台中市",
+      "location_address": "臺中市北區精武路291之3號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "「陳千武文學客廳」特色展覽｜臺中市精武圖書館",
+      "organizer": "(中華民國)本活動無實體展演者",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "生活工藝館-陶藝DIY手作體驗",
+      "url": "https://www.ntcri.gov.tw/home/zh-tw/activitysoonlist/7490912",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 400,
+      "is_free": false,
+      "summary": "生活工藝館-陶藝DIY手作體驗｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)蘿倫美學空間",
+      "tags": [
+        "體驗課",
+        "DIY手作",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "生活工藝館-漆藝DIY手作體驗",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 200,
+      "is_free": false,
+      "summary": "生活工藝館-漆藝DIY手作體驗｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)漆道坊",
+      "tags": [
+        "體驗課",
+        "DIY手作",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "生活工藝館-竹藝DIY手作體驗",
+      "url": "https://www.ntcri.gov.tw/home/zh-tw/activitysoonlist/7490939",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 60,
+      "is_free": false,
+      "summary": "生活工藝館-竹藝DIY手作體驗｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)藏知工坊",
+      "tags": [
+        "體驗課",
+        "DIY手作",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "生活工藝館-植物染DIY手作體驗",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 29,
+      "is_free": false,
+      "summary": "生活工藝館-植物染DIY手作體驗｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)安染工坊",
+      "tags": [
+        "體驗課",
+        "DIY手作",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "生活工藝館-樹藝DIY手作體驗",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 200,
+      "is_free": false,
+      "summary": "生活工藝館-樹藝DIY手作體驗｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)樹藝工坊",
+      "tags": [
+        "體驗課",
+        "DIY手作",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "戴勝益創作個展",
+      "url": "https://epbooks.com.tw/ep-museum",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣鹿谷鄉中正路二段211巷19號",
+      "age_min": null,
+      "age_max": null,
+      "price": 100,
+      "is_free": false,
+      "summary": "戴勝益創作個展｜益品美術館",
+      "organizer": "(中華民國)戴勝益",
+      "tags": [
+        "藝術課",
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "歡樂聖誕夜-親子共學",
+      "url": "https://www.accupass.com/event/2612230050371906050628",
+      "date_start": "2026-12-24",
+      "date_end": "2026-12-24",
+      "location_city": "彰化縣",
+      "location_address": null,
+      "age_min": null,
+      "age_max": null,
+      "price": null,
+      "is_free": null,
+      "summary": "歡樂聖誕夜-親子共學",
+      "organizer": null,
+      "tags": [],
+      "source": "accupass"
+    },
+    {
       "title": "鹿芝谷冬日親子小探險｜寒假親子半日營",
       "url": "https://www.accupass.com/event/2612040519422551603200",
       "date_start": "2027-01-21",
@@ -2628,6 +2816,336 @@
       "organizer": null,
       "tags": [],
       "source": "accupass"
+    },
+    {
+      "title": "國史館臺灣文獻館文物大樓常設展",
+      "url": "https://www.th.gov.tw/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣南投市中興新村光明一路254號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "國史館臺灣文獻館文物大樓常設展｜國史館臺灣文獻館",
+      "organizer": "(中華民國)國史館臺灣文獻館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "第三特展室（兒童館）：客庄遊樂去－探索客庄生活智慧及節慶生活",
+      "url": "https://thcdc.hakka.gov.tw/1241/1258/7372/8011/post",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "苗栗縣",
+      "location_address": "苗栗縣銅鑼鄉銅科南路6號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "第三特展室（兒童館）：客庄遊樂去－探索客庄生活智慧及節慶生活｜臺灣客家文化館（客家委員會客家文化發展中心）",
+      "organizer": "(中華民國)客家委員會客家文化發展中心",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "竹藝博物館常設展",
+      "url": "https://www.nthcc.gov.tw/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣南投市建國路135號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "竹藝博物館常設展｜南投縣政府文化局",
+      "organizer": "(中華民國)南投縣政府文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "西方浪漫．臺灣製造—70年代臺灣瓷偶產業的故事",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "苗栗縣",
+      "location_address": "苗栗縣苗栗市水流娘巷11鄰8-2號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "西方浪漫．臺灣製造—70年代臺灣瓷偶產業的故事｜苗栗工藝產業研發分館",
+      "organizer": "(中華民國)國立台灣工藝研究發展中心苗栗工藝產業研發分館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "蚵藝作品常態展",
+      "url": "http://www.ork.org.tw/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣芳苑鄉漁港路900號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "蚵藝作品常態展｜王功蚵藝文化館",
+      "organizer": "(中華民國)王功蚵藝文化館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "彰化基督教醫院院史文物展",
+      "url": "http://www.cchhmuseum.org/archive/index.php",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣彰化市南校街135號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "彰化基督教醫院院史文物展｜彰化基督教醫院",
+      "organizer": "(中華民國)彰化基督教醫院",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "與稻香共生常態展─台灣穀堡：稻米博物館",
+      "url": "https://www.ricecastle.com.tw/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣埤頭鄉彰水路二段526號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "與稻香共生常態展─台灣穀堡：稻米博物館｜台灣穀堡",
+      "organizer": "(中華民國)台灣穀堡",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "員林市警察故事館展覽",
+      "url": "http://viablog.okmall.tw/blogview.php?blogid=1667",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣員林市",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "員林市警察故事館展覽｜員林市（彰化縣）=",
+      "organizer": "(中華民國)彰化縣員林市公所",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "蘭大弼根的故事常態展",
+      "url": "https://cchhmuseum.org/archive/index.php",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣彰化市南校街135號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "蘭大弼根的故事常態展｜彰化基督教醫院",
+      "organizer": "(中華民國)彰化基督教醫院",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "彰化縣1895八卦山抗日保台史蹟常態展",
+      "url": "https://www.changhua.gov.tw/RowContent/19",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣彰化市中山路2段500號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "彰化縣1895八卦山抗日保台史蹟常態展｜彰化縣立圖書館",
+      "organizer": "(中華民國)彰化縣文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "吳肇勳書法館展覽",
+      "url": "https://culture.bocach.gov.tw/portfolio/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣鹿港鎮",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "吳肇勳書法館展覽｜鹿港鎮（彰化縣）=",
+      "organizer": "(中華民國)吳肇勳書法館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "彰化縣二二八暨人權紀念館常態展",
+      "url": "https://culture.bocach.gov.tw/portfolio/",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣北斗鎮",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "彰化縣二二八暨人權紀念館常態展｜北斗鎮（彰化縣）=",
+      "organizer": "(中華民國)彰化縣文化局",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "作伙歡喜來閱讀～閱翻悅有趣：老庄社區圖書展（借閱活動）",
+      "url": "https://www.juolan.gov.tw/Default.aspx",
+      "date_start": "2026-01-01",
+      "date_end": "2026-12-31",
+      "location_city": "苗栗縣",
+      "location_address": "苗栗縣卓蘭鎮",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "作伙歡喜來閱讀～閱翻悅有趣：老庄社區圖書展（借閱活動）｜卓蘭鎮（苗栗縣）=",
+      "organizer": "(中華民國)苗栗縣卓蘭鎮立圖書館",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "篳路藍縷．大埔城故事多｜埔里社廳設治150年紀念主題特展",
+      "url": "https://www.lib.ncnu.edu.tw/index.php/tw/?fbclid=IwAR31wf7246eQMyBN4erTdYwfb4mC-0Trdib-kfTXSmN1kUqjxyLXIVAmfr0",
+      "date_start": "2026-02-10",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣埔里鎮大學路500號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "篳路藍縷．大埔城故事多｜埔里社廳設治150年紀念主題特展｜國立暨南國際大學圖書館",
+      "organizer": "(中華民國)南投縣埔里鎮公所",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "工藝未來式-在山海間的冒險－工藝尋覓密&工藝玩玩聚（常設展）",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-02-18",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "工藝未來式-在山海間的冒險－工藝尋覓密&工藝玩玩聚（常設展）｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)國立臺灣工藝研究發展中心",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "2026年12月【和美鎮立圖書館-主題書展】",
+      "url": "https://www.facebook.com/profile.php?id=100064506377025",
+      "date_start": "2026-12-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣和美鎮道周路346號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "2026年12月【和美鎮立圖書館-主題書展】｜彰化縣和美鎮立圖書館",
+      "organizer": "(中華民國)彰化縣和美鎮立圖書館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "「觸見陶光-用雙手感受陶藝之美」常態展",
+      "url": "https://www.facebook.com/miaoliceramics",
+      "date_start": "2026-04-17",
+      "date_end": "2026-12-31",
+      "location_city": "苗栗縣",
+      "location_address": "苗栗縣公館鄉14鄰館南352號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "「觸見陶光-用雙手感受陶藝之美」常態展｜苗栗陶瓷農創園區",
+      "organizer": "(中華民國)苗栗縣政府文化觀光局",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "2026-2027 工藝遶境展【不只是 工藝】",
+      "url": "https://event.culture.tw/mocweb/reg/NTCRI/Index.init.ctr?openExternalBrowser=1",
+      "date_start": "2026-06-05",
+      "date_end": "2026-12-31",
+      "location_city": "南投縣",
+      "location_address": "南投縣草屯鎮中正路573號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "2026-2027 工藝遶境展【不只是 工藝】｜國立臺灣工藝研究發展中心（臺灣工藝文化園區）",
+      "organizer": "(中華民國)國立臺灣工藝研究發展中心",
+      "tags": [],
+      "source": "culture_cloud"
+    },
+    {
+      "title": "2026年12月【大城鄉立圖書館-主題書展】",
+      "url": "https://www.facebook.com/profile.php?id=100067193526955",
+      "date_start": "2026-12-01",
+      "date_end": "2026-12-31",
+      "location_city": "彰化縣",
+      "location_address": "彰化縣大城鄉中平路163號",
+      "age_min": null,
+      "age_max": null,
+      "price": 0,
+      "is_free": true,
+      "summary": "2026年12月【大城鄉立圖書館-主題書展】｜彰化縣大城鄉立圖書館",
+      "organizer": "(中華民國)彰化縣大城鄉立圖書館",
+      "tags": [
+        "室內"
+      ],
+      "source": "culture_cloud"
     }
   ]
 }
